@@ -16,6 +16,13 @@ Building practical web applications and reliable digital solutions.
 <a href="mailto:ali.alhamwi.256@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://ali2alhmwi.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-9d4edd?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
+<br />
+<br />
+
+<a href="https://github.com/ALI2ALHMWI">
+  <img src="./assets/profile-photo.svg" alt="Ali Alhamwi" width="220" height="220" />
+</a>
+
 </div>
 
 ---
