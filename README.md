@@ -227,32 +227,12 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ALI2ALHMWI&show_icons=true&theme=radical&hide_border=false&include_all_commits=true" alt="GitHub Statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALI2ALHMWI&layout=compact&theme=radical&hide_border=false" alt="Top Languages" />
+<img width="49%" src="./assets/github-stats.svg" alt="GitHub Statistics" />
+<img width="49%" src="./assets/top-languages.svg" alt="Top Languages" />
 
 <br />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=ALI2ALHMWI&theme=radical&hide_border=false" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ALI2ALHMWI&theme=radical&no-frame=false&column=7" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## 📌 Top Contributed Repositories
-
-<div align="center">
-
-<img src="https://github-contributor-stats.vercel.app/api?username=ALI2ALHMWI&limit=5&theme=radical&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
 
 </div>
 
