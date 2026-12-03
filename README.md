@@ -20,7 +20,7 @@ Building practical web applications and reliable digital solutions.
 <br />
 
 <a href="https://github.com/ALI2ALHMWI">
-  <img src="./assets/profile-photo.svg" alt="Ali Alhamwi" width="220" height="220" />
+  <img src="./assets/profile-neon.jpg" alt="Ali Alhamwi - Neon profile portrait" width="275" />
 </a>
 
 </div>
