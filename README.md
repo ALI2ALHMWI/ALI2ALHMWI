@@ -96,6 +96,23 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 ---
 
+## 🧠 Featured Engineering Project
+
+### [Inventory Management API](https://github.com/ALI2ALHMWI/inventory-management-api)
+
+**Production-Oriented Inventory & Order Management REST API**
+
+- Building a Laravel 12 API for a single company operating across multiple warehouses.
+- Designing a modular monolith with clear module boundaries and documented architecture decisions.
+- Modeling customer and employee accounts, addresses, warehouses, inventory, orders, payments, and returns.
+- Focusing on transactional consistency, database constraints, row-level locking, and concurrency-safe workflows.
+- Developing automated tests alongside implementation to verify business rules and data integrity.
+
+**Tech:** PHP 8.3 · Laravel 12 · MySQL · REST APIs · PHPUnit
+
+*Active development — architecture, database foundation, and core modules are being implemented incrementally.*
+
+
 ## 💼 Professional Experience
 
 ### Freelance Full Stack Developer
@@ -176,23 +193,9 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 ## 🧪 Selected Development Projects
 
-### [Inventory Management API](https://github.com/ALI2ALHMWI/inventory-management-api)
-
-**Production-Oriented Inventory & Order Management REST API**
-
-- Building a Laravel 12 API for a single company operating across multiple warehouses.
-- Designing a modular monolith with clear module boundaries and documented architecture decisions.
-- Modeling customer and employee accounts, addresses, warehouses, inventory, orders, payments, and returns.
-- Focusing on transactional consistency, database constraints, row-level locking, and concurrency-safe workflows.
-- Developing automated tests alongside implementation to verify business rules and data integrity.
-
-**Tech:** PHP 8.3 · Laravel 12 · MySQL · REST APIs · PHPUnit
-
-*Active development — architecture, database foundation, and core modules are being implemented incrementally.*
-
 ### [AKF Tender Supplier Management](https://github.com/majedhmoud/b4f-akf-tender-supplier-management)
 
-**B4F Internship Hackathon**
+**Collaborative Procurement Platform — Bytes4Future**
 
 - Contributed to backend REST APIs and PostgreSQL data models for a procurement platform.
 - Worked with NestJS, Prisma, and PostgreSQL.
@@ -229,9 +232,9 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 **Byts4Future — Power Up & Bootcamp · 2026**
 
-- Strengthened frontend and backend development skills.
+- Strengthened frontend and backend development skills through project-based training.
 - Worked with React, Node.js, Next.js, TypeScript, MongoDB, and Express.
-- Participated in collaborative projects and team-based development.
+- Took on team coordination responsibilities, including distributing tasks and following up on execution.
 
 ---
 
