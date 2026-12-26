@@ -7,7 +7,7 @@
 Building practical web applications and reliable digital solutions.
 
 <img src="https://komarev.com/ghpvc/?username=ALI2ALHMWI&label=Profile%20Views&color=9d4edd&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/badge/Experience-3%2B%20Years-9d4edd?style=for-the-badge" alt="Experience" />
+<img src="https://img.shields.io/badge/Experience-2%20Years-9d4edd?style=for-the-badge" alt="Experience" />
 <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-22c55e?style=for-the-badge" alt="Open to Opportunities" />
 
 <br />
@@ -29,7 +29,7 @@ Building practical web applications and reliable digital solutions.
 
 ## 👋 About Me
 
-I'm a **Full Stack Developer** with **3 years of hands-on experience** building, developing, and maintaining production web applications for real clients.
+I'm a **Software Engineering professional and Full Stack Developer** with **2 years of hands-on development experience** building and maintaining web applications for real clients, alongside focused backend engineering projects.
 
 My primary expertise is in **PHP and Laravel**, with practical experience developing business applications, e-commerce platforms, content management systems, administrative dashboards, and RESTful APIs.
 
@@ -100,7 +100,7 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 ### Freelance Full Stack Developer
 
-*Self-Employed · September 2023 – Present*
+*Independent Client Projects · 2 years of hands-on experience*
 
 - Developing and maintaining web applications for multiple clients.
 - Building backend systems, REST APIs, database structures, and administrative dashboards.
@@ -160,15 +160,6 @@ I'm passionate about continuous learning, collaborating with development teams, 
 
 **Tech:** Laravel · Filament · Blade
 
-### 🍕 [Milano Pizza](https://milanopizzagrandsalinetx.com/en)
-
-**Restaurant Website & CMS**
-
-- Developed a restaurant website with a customized administration panel.
-- Implemented dynamic content management and website sections.
-
-**Tech:** Laravel · Filament · Blade
-
 ### ⚖️ Law Firm Management System
 
 **Private Business Application**
@@ -184,6 +175,20 @@ I'm passionate about continuous learning, collaborating with development teams, 
 ---
 
 ## 🧪 Selected Development Projects
+
+### [Inventory Management API](https://github.com/ALI2ALHMWI/inventory-management-api)
+
+**Production-Oriented Inventory & Order Management REST API**
+
+- Building a Laravel 12 API for a single company operating across multiple warehouses.
+- Designing a modular monolith with clear module boundaries and documented architecture decisions.
+- Modeling customer and employee accounts, addresses, warehouses, inventory, orders, payments, and returns.
+- Focusing on transactional consistency, database constraints, row-level locking, and concurrency-safe workflows.
+- Developing automated tests alongside implementation to verify business rules and data integrity.
+
+**Tech:** PHP 8.3 · Laravel 12 · MySQL · REST APIs · PHPUnit
+
+*Active development — architecture, database foundation, and core modules are being implemented incrementally.*
 
 ### [AKF Tender Supplier Management](https://github.com/majedhmoud/b4f-akf-tender-supplier-management)
 
